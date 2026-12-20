@@ -1,0 +1,11 @@
+# Ignore temporary files
+*.tmp
+
+# Ignore log files
+*.log
+
+# Ignore backup files
+*.bak
+
+# Ignore temporary folders
+temp/
