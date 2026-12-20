@@ -1,35 +1,34 @@
-COURSE 1: VERSION CONTROL WITH GIT
+# Course 1: Version Control with Git
 
-Name: Basant Saud
+## 1. Introduction to Version Control
+Version control is a system that tracks changes made to files over time. It helps developers manage different versions of a project.
 
-1. What is Git?
-Git is a distributed version control system.
+## 2. What is Git?
+Git is a distributed version control system used to track changes in files and manage software development projects.
 
-2. What is Version Control?
-Version control tracks changes made to files.
+## 3. What is a Repository?
+A repository is a storage location where project files and their version history are maintained.
 
-3. What is GitHub?
-GitHub is an online platform for hosting Git repositories.
+## 4. Working Directory
+The working directory is the folder where files are created, edited and modified.
 
-4. Why do we use Git?
-- To track changes.
-- To manage project versions.
-- To collaborate with developers.
-- To restore previous versions.
-5. What is a Git Repository?
-A Git repository stores project files and their
-version history.
-What is git diff?
+## 5. Staging Area
+The staging area contains changes selected for the next commit.
 
-It displays differences between file versions.
-<<<<<<< HEAD
-Git helps developers collaborate on projects.
-<<<<<<< HEAD
-Git helps developers collaborate on projects.
-=======
-Git is useful for managing software development projects.
->>>>>>> conflict-practice
+## 6. Commit
+A commit saves a snapshot of the staged changes in the Git repository.
 
-=======
-Git is useful for managing software development projects.
->>>>>>> conflict-practice
+## 7. Branch
+A branch allows developers to work independently without directly affecting the main branch.
+
+## 8. Merge
+Merging combines changes from different branches.
+
+## 9. Merge Conflict
+A merge conflict occurs when Git cannot automatically combine changes. Developers must resolve it manually.
+
+## 10. GitHub
+GitHub is an online platform for hosting Git repositories and collaborating on projects.
+
+## Conclusion
+Git helps developers track project changes, manage different versions, collaborate and maintain project history.
