@@ -16,3 +16,6 @@ GitHub is an online platform for hosting Git repositories.
 - To manage project versions.
 - To collaborate with developers.
 - To restore previous versions.
+5. What is a Git Repository?
+A Git repository stores project files and their
+version history.
