@@ -22,4 +22,14 @@ version history.
 What is git diff?
 
 It displays differences between file versions.
+<<<<<<< HEAD
 Git helps developers collaborate on projects.
+<<<<<<< HEAD
+Git helps developers collaborate on projects.
+=======
+Git is useful for managing software development projects.
+>>>>>>> conflict-practice
+
+=======
+Git is useful for managing software development projects.
+>>>>>>> conflict-practice
