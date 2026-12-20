@@ -1,0 +1,17 @@
+# Git Practical Work
+
+## Exercises Completed
+
+1. Initialized a Git repository using git init.
+2. Created and edited project files.
+3. Added files to the staging area.
+4. Committed changes.
+5. Created and switched branches.
+6. Merged branches.
+7. Practised resolving merge conflicts.
+8. Connected the local repository to GitHub.
+9. Pushed commits to the remote repository.
+10. Created a README.md file.
+
+## Conclusion
+I practised basic Git operations and learned how to manage project files using Git and GitHub.
