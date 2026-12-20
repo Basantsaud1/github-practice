@@ -22,3 +22,4 @@ version history.
 What is git diff?
 
 It displays differences between file versions.
+Git is useful for managing software development projects.
