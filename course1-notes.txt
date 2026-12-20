@@ -1,0 +1,18 @@
+COURSE 1: VERSION CONTROL WITH GIT
+
+Name: Basant Saud
+
+1. What is Git?
+Git is a distributed version control system.
+
+2. What is Version Control?
+Version control tracks changes made to files.
+
+3. What is GitHub?
+GitHub is an online platform for hosting Git repositories.
+
+4. Why do we use Git?
+- To track changes.
+- To manage project versions.
+- To collaborate with developers.
+- To restore previous versions.
