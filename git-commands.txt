@@ -1,0 +1,31 @@
+BASIC GIT COMMANDS
+
+1. git init
+Initializes a Git repository.
+
+2. git status
+Shows the status of files.
+
+3. git add
+Adds files to the staging area.
+
+4. git commit
+Saves changes in the repository.
+
+5. git branch
+Displays available branches.
+
+6. git switch
+Switches between branches.
+
+7. git merge
+Combines branches.
+
+8. git push
+Uploads changes to GitHub.
+
+9. git pull
+Downloads changes from GitHub.
+
+10. git clone
+Copies a remote repository.
