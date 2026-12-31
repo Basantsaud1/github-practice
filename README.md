@@ -88,3 +88,48 @@ I learned the fundamentals of Git and version control through practical exercise
 
 Basant Saud
 
+# 👨‍💻 Basant Kumar Saud
+
+### Computer Engineering Student | Python | Data Science | Machine Learning
+
+Welcome to my GitHub repository! 🚀
+
+I'm a Computer Engineering student passionate about programming, data science, machine learning, and technology.
+
+## 📚 My Learning Journey
+
+This repository contains certificates and learning achievements from my self-paced courses.
+
+### 🏆 Certificates
+
+1. Introduction to Python
+2. Version Control with Git
+3. Python for Data Science
+4. Data Visualization with Python
+5. Machine Learning with Python
+6. Data Analysis with Python
+7. Pandas
+
+## 🛠️ Skills I'm Learning
+
+- Python Programming
+- Git and GitHub
+- Pandas
+- Data Analysis
+- Data Visualization
+- Machine Learning
+
+## 🎯 My Goals
+
+- Improve my Python programming skills.
+- Build real-world data science projects.
+- Learn machine learning and artificial intelligence.
+- Develop a strong GitHub portfolio.
+
+## 🔗 Connect With Me
+
+- GitHub: [@Basantsaud1](https://github.com/Basantsaud1)
+
+---
+
+⭐ Thank you for visiting my repository!
